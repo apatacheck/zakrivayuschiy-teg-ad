@@ -415,7 +415,29 @@
           </div>
         </div>
       </article>
+      <button type="button" class="button save-button" aria-haspopup="dialog">
+        <svg class="save-button__icon" width="21" height="21" aria-hidden="true">
+          <use href="./svg/floppy.svg#floppy"></use>
+        </svg>
+        <span class="button__text">Сохранить на память</span>
+      </button>
     </main>
+
+    <dialog class="modal" id="save-modal" aria-labelledby="modal-title">
+      <div class="modal__content">
+        <svg class="modal__icon" width="39" height="39" aria-hidden="true">
+          <use href="./svg/floppy.svg#floppy"></use>
+        </svg>
+        <h2 class="modal__title" id="modal-title">
+          Вставьте дискету, чтобы продолжить
+        </h2>
+      </div>
+      <form method="dialog" class="modal__form">
+        <button type="submit" class="button modal__button">
+          <span class="button__text">ОК</span>
+        </button>
+      </form>
+    </dialog>
     <script src="./scripts/like.js"></script>
   </body>
 </html>
