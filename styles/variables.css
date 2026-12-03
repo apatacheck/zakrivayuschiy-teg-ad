@@ -11,4 +11,6 @@
     repeating-linear-gradient(180deg, #d3d3d3 0 2px, transparent 2px 4px),
     linear-gradient(180deg, #e7e7e7 0.01%, #1a1a1a 100%);
   --stroke-color: #ffffff;
+  --contour-color: #000000;
+  --animation-fill-color: #ff0000;
 }
