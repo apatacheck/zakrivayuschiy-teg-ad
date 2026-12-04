@@ -11,6 +11,7 @@
 */
 
 
+.like-icon,
 .like-icon .heart {
   transform-origin: center;
 }
@@ -83,7 +84,7 @@
   }
 
   50% {
-    transform: scale(1.5);
+    transform: scale(1.25);
   }
 
   100% {

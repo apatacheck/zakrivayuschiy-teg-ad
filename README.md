@@ -1,1 +1,1 @@
-https://github.com/apatacheck/zakrivayuschiy-teg-ad
+https://apatacheck.github.io/zakrivayuschiy-teg-ad/

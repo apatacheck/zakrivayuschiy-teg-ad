@@ -1,5 +1,5 @@
 .page {
-  min-inline-size: 320px;
+  min-inline-size: min(20rem, 100%);
   min-block-size: 100dvb;
   display: flex;
   flex-direction: column;
@@ -274,6 +274,10 @@
 }
 
 @media (width <= 375px) {
+  .header__title {
+    font-size: clamp(2.5rem, 0.5rem + 10.9vw, 3.0625rem);
+  }
+
   .card__label {
     top: 22px;
     right: 12px;
